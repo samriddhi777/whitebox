@@ -127,6 +127,7 @@ in the broader picture, businesses and organisations today rely on such XAI fram
 this isn't a question about functionality; yes, these currently available tools must have very research backed, robust architecture that should provide accurate explanations and intellectual clarity to devs. the real question is about ***reliability***. 
 - how much trust is too much trust?
 - how do we know that the model is not secretly learning illegal patterns to provide biased results but pointing to irrelevant features and convincing the reader to look away from the actual problem?
+
 this isn't hypothetical. researchers have already demonstrated that SHAP and LIME are vulnerable to adversarially constructed classifiers: an attacker can build a model that exploits how these tools sample and perturb data, behaving fairly when the explainer is probing it, but discriminating on protected attributes in normal operation, without the explanation ever revealing the deception. what would it take for one, very talented attacker to manipulate the entire XAI pipeline to cover his tracks and maintain persistence to his malice? my undergrad in cybersecurity may have taught me to be more skeptical, because when one tool or service carries the responsibility of reputed organisations having millions of clients, there must be absolutely no room for error. ***zero trust, as they call it, never trust and always verify.***
  
 ## limitations:
