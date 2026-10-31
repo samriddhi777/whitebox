@@ -114,7 +114,7 @@ every module's docstring explains not just *what* it does but *why it's built th
 - **groq + python-dotenv** *(optional)* — plain-english LLM narration layer, key loaded via env var, `.env`, or CLI flag
 - **pandas / numpy** — data handling
   
-## context (read if you want some conceptual briefing, or if you just have time):
+## abstract:
  
 as sophisticated and cognitive as they get, powering complex models and serving as the brains while making hundreds and thousands of decisions internally to collapse massive input data into one or more simple outputs, deep learning algorithms are infamous for their decades long, black box problem. 
  
